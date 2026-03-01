@@ -1,0 +1,92 @@
+html{
+    font-family: Helvetica;
+    background-color: green;
+}
+
+.container{
+    max-width: 1100px;
+    background-color: blue;
+    position: relative;
+    margin: 50px auto;
+    padding: 20px 50px;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+/*header*/
+.header{
+    text-align: center;
+}
+
+.main-title{
+    font-size: 40px;
+}
+
+.main-paragraph{
+    font-size: italic;
+}
+
+/*imagem destaque*/
+.featured-image{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.featured-image img{
+    width: 60%;
+    height: auto;
+}
+
+figcaption{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/*Biografia*/
+.biograph-container{
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 3px solid red;
+    border-bottom: 3px solid red;
+}
+
+/*Quotes*/
+.quotes-contanier{
+    background-color: yellow;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.quotes-contanier blockquote{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.quotes-contanier p{
+    font-style: italic;
+}
+
+/*Curiosidades*/
+.curiosites-contanier{
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 3px solid red;
+    border-bottom: 3px solid red;
+}
+
+.curiosites-contanier li{
+    height: 30px;
+}
+
+/*imgagem bold*/
+.img-bold{
+    font-weight: bold;
+    text-align: center;
+}
+
+.img-bold img{
+    width: 60%;
+    height: auto;
+}
+
